@@ -1,0 +1,16 @@
+2026-12-08 15:51:10,524 INFO     [__main__] output directory: D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075110Z
+2026-12-08 15:51:10,525 INFO     [__main__] experiment: 5 formal runs per config, 1 warm-up runs, workers=['worker_1', 'worker_2']
+2026-12-08 15:51:13,429 INFO     [__main__] warm-up 1/1 single_worker complete
+2026-12-08 15:51:16,380 INFO     [__main__] warm-up 1/1 two_workers complete
+2026-12-08 15:51:16,388 INFO     [__main__] formal run 1/5: single_worker
+2026-12-08 15:51:19,476 INFO     [__main__] formal run 1/5: two_workers
+2026-12-08 15:51:22,702 INFO     [__main__] formal run 2/5: single_worker
+2026-12-08 15:51:25,904 INFO     [__main__] formal run 2/5: two_workers
+2026-12-08 15:51:29,207 INFO     [__main__] formal run 3/5: single_worker
+2026-12-08 15:51:32,341 INFO     [__main__] formal run 3/5: two_workers
+2026-12-08 15:51:36,131 INFO     [__main__] formal run 4/5: single_worker
+2026-12-08 15:51:39,189 INFO     [__main__] formal run 4/5: two_workers
+2026-12-08 15:51:42,394 INFO     [__main__] formal run 5/5: single_worker
+2026-12-08 15:51:45,597 INFO     [__main__] formal run 5/5: two_workers
+2026-12-08 15:51:50,923 INFO     [__main__] single_worker: training 1.995s ± 0.025s, end-to-end 3.066s ± 0.062s, final loss 0.12684895 ± 0.00000000
+2026-12-08 15:51:50,923 INFO     [__main__] two_workers: training 2.054s ± 0.088s, end-to-end 3.231s ± 0.282s, final loss 0.12684895 ± 0.00000000

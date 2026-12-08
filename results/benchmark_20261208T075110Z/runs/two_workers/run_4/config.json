@@ -1,0 +1,53 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 63878,
+    "max_workers": 16
+  },
+  "workers": {
+    "ids": [
+      "worker_1",
+      "worker_2"
+    ],
+    "startup_timeout_seconds": 30,
+    "connect_retry_interval_seconds": 0.5
+  },
+  "rpc": {
+    "timeout_seconds": 10,
+    "submit_timeout_grace_seconds": 15
+  },
+  "barrier": {
+    "timeout_seconds": 60
+  },
+  "model": {
+    "initial_weight": 0.0,
+    "initial_bias": 0.0,
+    "learning_rate": 0.05
+  },
+  "dataset": {
+    "num_samples": 10000,
+    "true_weight": 2.0,
+    "true_bias": 3.0,
+    "noise_std": 0.5,
+    "x_min": -5.0,
+    "x_max": 5.0,
+    "seed": 42
+  },
+  "training": {
+    "num_rounds": 100
+  },
+  "checkpoint": {
+    "enabled": true,
+    "dir": "D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075110Z\\runs\\two_workers\\run_4\\checkpoints",
+    "file_name": "latest.json"
+  },
+  "metrics": {
+    "enabled": true,
+    "dir": "D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075110Z",
+    "file_name": "metrics_two_workers_run_4.jsonl"
+  },
+  "logging": {
+    "level": "INFO",
+    "dir": "D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075110Z\\runs\\two_workers\\run_4\\logs"
+  }
+}

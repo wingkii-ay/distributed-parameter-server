@@ -1,0 +1,18 @@
+2026-12-08 15:47:42,314 INFO     [__main__] output directory: D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T074742Z
+2026-12-08 15:47:42,315 INFO     [__main__] experiment: 5 formal runs per config, 1 warm-up runs, workers=['worker_1', 'worker_2']
+2026-12-08 15:47:45,061 INFO     [__main__] warm-up 1/1 single_worker complete
+2026-12-08 15:47:47,591 INFO     [__main__] warm-up 1/1 two_workers complete
+2026-12-08 15:47:47,597 INFO     [__main__] formal run 1/5: single_worker
+2026-12-08 15:47:50,262 INFO     [__main__] formal run 1/5: two_workers
+2026-12-08 15:47:53,011 INFO     [__main__] formal run 2/5: single_worker
+2026-12-08 15:47:55,710 INFO     [__main__] formal run 2/5: two_workers
+2026-12-08 15:47:58,641 INFO     [__main__] formal run 3/5: single_worker
+2026-12-08 15:48:01,593 INFO     [__main__] formal run 3/5: two_workers
+2026-12-08 15:48:04,426 INFO     [__main__] formal run 4/5: single_worker
+2026-12-08 15:48:07,173 INFO     [__main__] formal run 4/5: two_workers
+2026-12-08 15:48:10,079 INFO     [__main__] formal run 5/5: single_worker
+2026-12-08 15:48:12,961 INFO     [__main__] formal run 5/5: two_workers
+2026-12-08 15:48:16,386 WARNING  [matplotlib.font_manager] findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+2026-12-08 15:48:16,395 WARNING  [matplotlib.font_manager] findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+2026-12-08 15:48:18,518 INFO     [__main__] single_worker: training 1.722s ± 0.104s, end-to-end 2.727s ± 0.119s, final loss 0.12684895 ± 0.00000000
+2026-12-08 15:48:18,523 INFO     [__main__] two_workers: training 1.829s ± 0.097s, end-to-end 2.822s ± 0.092s, final loss 0.12684895 ± 0.00000000

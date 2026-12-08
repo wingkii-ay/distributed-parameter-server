@@ -1,0 +1,6 @@
+grpcio>=1.68
+grpcio-tools>=1.68
+protobuf>=5.26,<7
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8.0

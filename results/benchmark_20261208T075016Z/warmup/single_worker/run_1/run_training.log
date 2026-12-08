@@ -1,0 +1,415 @@
+2026-12-08 15:50:17,028 INFO     [__main__] starting Parameter Server process
+2026-12-08 15:50:17,514 INFO     [src.server.parameter_server] metrics collection is disabled
+2026-12-08 15:50:17,515 INFO     [src.server.trainer] no checkpoint at D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json; starting from the configured initial parameters
+2026-12-08 15:50:17,531 INFO     [src.server.parameter_server] Parameter Server listening on 127.0.0.1:61240 (expected workers: 1, barrier timeout: 60.0s, rounds: 100)
+2026-12-08 15:50:17,550 INFO     [src.server.parameter_server] Parameter Server ready (workers=worker_1); press Ctrl+C to stop
+2026-12-08 15:50:17,579 INFO     [__main__] Parameter Server ready at 127.0.0.1:61240; starting 1 worker processes
+2026-12-08 15:50:18,488 INFO     [__main__] worker worker_1 connecting to 127.0.0.1:61240 (rpc timeout 10.0s, submit deadline 75.0s)
+2026-12-08 15:50:18,502 INFO     [src.server.parameter_server] GetParameters worker_id=worker_1 round_id=0
+2026-12-08 15:50:18,504 INFO     [__main__] connected; GetParameters -> {"weights": 0.0, "bias": 0.0, "round_id": 0, "learning_rate": 0.05}
+2026-12-08 15:50:18,505 INFO     [__main__] initial GetTrainingStatus -> {"round_id": 0, "submitted_worker_count": 0, "expected_worker_count": 1, "weights": 0.0, "bias": 0.0, "training_complete": false, "training_failed": false, "error": ""}
+2026-12-08 15:50:18,530 INFO     [__main__] local dataset: 10000 samples; starting at round 0 with weights=0.000000 bias=0.000000
+2026-12-08 15:50:18,531 INFO     [src.server.trainer] round 0 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,538 INFO     [src.server.trainer] round 0 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=1)
+2026-12-08 15:50:18,538 INFO     [src.server.trainer] round 0 completed: workers=worker_1 total_samples=10000 grad=(-16.530595, -2.955240) global_loss=21.062286 weights 0.000000 -> 0.826530 bias 0.000000 -> 0.147762
+2026-12-08 15:50:18,539 INFO     [__main__] round 0 done: samples=10000 local_loss=21.062286 grad=(-16.530595, -2.955240) -> weights=0.826530 bias=0.147762
+2026-12-08 15:50:18,542 INFO     [src.server.trainer] round 1 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,549 INFO     [src.server.trainer] round 1 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=2)
+2026-12-08 15:50:18,549 INFO     [src.server.trainer] round 1 completed: workers=worker_1 total_samples=10000 grad=(-9.678682, -2.820448) global_loss=9.804199 weights 0.826530 -> 1.310464 bias 0.147762 -> 0.288784
+2026-12-08 15:50:18,550 INFO     [__main__] round 1 done: samples=10000 local_loss=9.804199 grad=(-9.678682, -2.820448) -> weights=1.310464 bias=0.288784
+2026-12-08 15:50:18,551 INFO     [src.server.trainer] round 2 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,558 INFO     [src.server.trainer] round 2 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=3)
+2026-12-08 15:50:18,558 INFO     [src.server.trainer] round 2 completed: workers=worker_1 total_samples=10000 grad=(-5.667734, -2.687020) global_loss=5.702534 weights 1.310464 -> 1.593851 bias 0.288784 -> 0.423135
+2026-12-08 15:50:18,559 INFO     [__main__] round 2 done: samples=10000 local_loss=5.702534 grad=(-5.667734, -2.687020) -> weights=1.593851 bias=0.423135
+2026-12-08 15:50:18,561 INFO     [src.server.trainer] round 3 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,568 INFO     [src.server.trainer] round 3 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=4)
+2026-12-08 15:50:18,569 INFO     [src.server.trainer] round 3 completed: workers=worker_1 total_samples=10000 grad=(-3.319778, -2.557116) global_loss=4.076785 weights 1.593851 -> 1.759839 bias 0.423135 -> 0.550991
+2026-12-08 15:50:18,570 INFO     [__main__] round 3 done: samples=10000 local_loss=4.076785 grad=(-3.319778, -2.557116) -> weights=1.759839 bias=0.550991
+2026-12-08 15:50:18,573 INFO     [src.server.trainer] round 4 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,579 INFO     [src.server.trainer] round 4 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=5)
+2026-12-08 15:50:18,579 INFO     [src.server.trainer] round 4 completed: workers=worker_1 total_samples=10000 grad=(-1.945275, -2.431866) global_loss=3.320880 weights 1.759839 -> 1.857103 bias 0.550991 -> 0.672585
+2026-12-08 15:50:18,580 INFO     [__main__] round 4 done: samples=10000 local_loss=3.320880 grad=(-1.945275, -2.431866) -> weights=1.857103 bias=0.672585
+2026-12-08 15:50:18,582 INFO     [src.server.trainer] round 5 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,589 INFO     [src.server.trainer] round 5 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=6)
+2026-12-08 15:50:18,590 INFO     [src.server.trainer] round 5 completed: workers=worker_1 total_samples=10000 grad=(-1.140596, -2.311799) global_loss=2.882409 weights 1.857103 -> 1.914133 bias 0.672585 -> 0.788174
+2026-12-08 15:50:18,591 INFO     [__main__] round 5 done: samples=10000 local_loss=2.882409 grad=(-1.140596, -2.311799) -> weights=1.914133 bias=0.788174
+2026-12-08 15:50:18,592 INFO     [src.server.trainer] round 6 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,597 INFO     [src.server.trainer] round 6 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=7)
+2026-12-08 15:50:18,598 INFO     [src.server.trainer] round 6 completed: workers=worker_1 total_samples=10000 grad=(-0.669474, -2.197104) global_loss=2.570204 weights 1.914133 -> 1.947607 bias 0.788174 -> 0.898030
+2026-12-08 15:50:18,598 INFO     [__main__] round 6 done: samples=10000 local_loss=2.570204 grad=(-0.669474, -2.197104) -> weights=1.947607 bias=0.898030
+2026-12-08 15:50:18,599 INFO     [src.server.trainer] round 7 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,606 INFO     [src.server.trainer] round 7 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=8)
+2026-12-08 15:50:18,607 INFO     [src.server.trainer] round 7 completed: workers=worker_1 total_samples=10000 grad=(-0.393608, -2.087774) global_loss=2.317053 weights 1.947607 -> 1.967287 bias 0.898030 -> 1.002418
+2026-12-08 15:50:18,608 INFO     [__main__] round 7 done: samples=10000 local_loss=2.317053 grad=(-0.393608, -2.087774) -> weights=1.967287 bias=1.002418
+2026-12-08 15:50:18,609 INFO     [src.server.trainer] round 8 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,614 INFO     [src.server.trainer] round 8 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=9)
+2026-12-08 15:50:18,615 INFO     [src.server.trainer] round 8 completed: workers=worker_1 total_samples=10000 grad=(-0.232041, -1.983694) global_loss=2.098389 weights 1.967287 -> 1.978889 bias 1.002418 -> 1.101603
+2026-12-08 15:50:18,616 INFO     [__main__] round 8 done: samples=10000 local_loss=2.098389 grad=(-0.232041, -1.983694) -> weights=1.978889 bias=1.101603
+2026-12-08 15:50:18,617 INFO     [src.server.trainer] round 9 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,624 INFO     [src.server.trainer] round 9 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=10)
+2026-12-08 15:50:18,625 INFO     [src.server.trainer] round 9 completed: workers=worker_1 total_samples=10000 grad=(-0.137384, -1.884691) global_loss=1.904404 weights 1.978889 -> 1.985758 bias 1.101603 -> 1.195838
+2026-12-08 15:50:18,626 INFO     [__main__] round 9 done: samples=10000 local_loss=1.904404 grad=(-0.137384, -1.884691) -> weights=1.985758 bias=1.195838
+2026-12-08 15:50:18,627 INFO     [src.server.trainer] round 10 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,632 INFO     [src.server.trainer] round 10 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=11)
+2026-12-08 15:50:18,632 INFO     [src.server.trainer] round 10 completed: workers=worker_1 total_samples=10000 grad=(-0.081898, -1.790565) global_loss=1.730482 weights 1.985758 -> 1.989853 bias 1.195838 -> 1.285366
+2026-12-08 15:50:18,633 INFO     [__main__] round 10 done: samples=10000 local_loss=1.730482 grad=(-0.081898, -1.790565) -> weights=1.989853 bias=1.285366
+2026-12-08 15:50:18,635 INFO     [src.server.trainer] round 11 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,641 INFO     [src.server.trainer] round 11 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=12)
+2026-12-08 15:50:18,642 INFO     [src.server.trainer] round 11 completed: workers=worker_1 total_samples=10000 grad=(-0.049345, -1.701101) global_loss=1.573912 weights 1.989853 -> 1.992320 bias 1.285366 -> 1.370421
+2026-12-08 15:50:18,643 INFO     [__main__] round 11 done: samples=10000 local_loss=1.573912 grad=(-0.049345, -1.701101) -> weights=1.992320 bias=1.370421
+2026-12-08 15:50:18,645 INFO     [src.server.trainer] round 12 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,651 INFO     [src.server.trainer] round 12 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=13)
+2026-12-08 15:50:18,651 INFO     [src.server.trainer] round 12 completed: workers=worker_1 total_samples=10000 grad=(-0.030219, -1.616084) global_loss=1.432743 weights 1.992320 -> 1.993831 bias 1.370421 -> 1.451225
+2026-12-08 15:50:18,652 INFO     [__main__] round 12 done: samples=10000 local_loss=1.432743 grad=(-0.030219, -1.616084) -> weights=1.993831 bias=1.451225
+2026-12-08 15:50:18,653 INFO     [src.server.trainer] round 13 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,659 INFO     [src.server.trainer] round 13 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=14)
+2026-12-08 15:50:18,660 INFO     [src.server.trainer] round 13 completed: workers=worker_1 total_samples=10000 grad=(-0.018957, -1.535304) global_loss=1.305383 weights 1.993831 -> 1.994779 bias 1.451225 -> 1.527990
+2026-12-08 15:50:18,660 INFO     [__main__] round 13 done: samples=10000 local_loss=1.305383 grad=(-0.018957, -1.535304) -> weights=1.994779 bias=1.527990
+2026-12-08 15:50:18,662 INFO     [src.server.trainer] round 14 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,667 INFO     [src.server.trainer] round 14 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=15)
+2026-12-08 15:50:18,668 INFO     [src.server.trainer] round 14 completed: workers=worker_1 total_samples=10000 grad=(-0.012302, -1.458553) global_loss=1.190456 weights 1.994779 -> 1.995394 bias 1.527990 -> 1.600918
+2026-12-08 15:50:18,670 INFO     [__main__] round 14 done: samples=10000 local_loss=1.190456 grad=(-0.012302, -1.458553) -> weights=1.995394 bias=1.600918
+2026-12-08 15:50:18,672 INFO     [src.server.trainer] round 15 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,678 INFO     [src.server.trainer] round 15 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=16)
+2026-12-08 15:50:18,678 INFO     [src.server.trainer] round 15 completed: workers=worker_1 total_samples=10000 grad=(-0.008345, -1.385635) global_loss=1.086739 weights 1.995394 -> 1.995812 bias 1.600918 -> 1.670200
+2026-12-08 15:50:18,679 INFO     [__main__] round 15 done: samples=10000 local_loss=1.086739 grad=(-0.008345, -1.385635) -> weights=1.995812 bias=1.670200
+2026-12-08 15:50:18,680 INFO     [src.server.trainer] round 16 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,685 INFO     [src.server.trainer] round 16 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=17)
+2026-12-08 15:50:18,685 INFO     [src.server.trainer] round 16 completed: workers=worker_1 total_samples=10000 grad=(-0.005972, -1.316360) global_loss=0.993137 weights 1.995812 -> 1.996110 bias 1.670200 -> 1.736018
+2026-12-08 15:50:18,686 INFO     [__main__] round 16 done: samples=10000 local_loss=0.993137 grad=(-0.005972, -1.316360) -> weights=1.996110 bias=1.736018
+2026-12-08 15:50:18,688 INFO     [src.server.trainer] round 17 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,694 INFO     [src.server.trainer] round 17 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=18)
+2026-12-08 15:50:18,694 INFO     [src.server.trainer] round 17 completed: workers=worker_1 total_samples=10000 grad=(-0.004529, -1.250547) global_loss=0.908661 weights 1.996110 -> 1.996337 bias 1.736018 -> 1.798545
+2026-12-08 15:50:18,695 INFO     [__main__] round 17 done: samples=10000 local_loss=0.908661 grad=(-0.004529, -1.250547) -> weights=1.996337 bias=1.798545
+2026-12-08 15:50:18,696 INFO     [src.server.trainer] round 18 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,701 INFO     [src.server.trainer] round 18 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=19)
+2026-12-08 15:50:18,702 INFO     [src.server.trainer] round 18 completed: workers=worker_1 total_samples=10000 grad=(-0.003632, -1.188023) global_loss=0.832421 weights 1.996337 -> 1.996518 bias 1.798545 -> 1.857946
+2026-12-08 15:50:18,703 INFO     [__main__] round 18 done: samples=10000 local_loss=0.832421 grad=(-0.003632, -1.188023) -> weights=1.996518 bias=1.857946
+2026-12-08 15:50:18,704 INFO     [src.server.trainer] round 19 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,711 INFO     [src.server.trainer] round 19 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=20)
+2026-12-08 15:50:18,711 INFO     [src.server.trainer] round 19 completed: workers=worker_1 total_samples=10000 grad=(-0.003058, -1.128625) global_loss=0.763615 weights 1.996518 -> 1.996671 bias 1.857946 -> 1.914377
+2026-12-08 15:50:18,712 INFO     [__main__] round 19 done: samples=10000 local_loss=0.763615 grad=(-0.003058, -1.128625) -> weights=1.996671 bias=1.914377
+2026-12-08 15:50:18,713 INFO     [src.server.trainer] round 20 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,719 INFO     [src.server.trainer] round 20 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=21)
+2026-12-08 15:50:18,720 INFO     [src.server.trainer] round 20 completed: workers=worker_1 total_samples=10000 grad=(-0.002676, -1.072196) global_loss=0.701517 weights 1.996671 -> 1.996805 bias 1.914377 -> 1.967987
+2026-12-08 15:50:18,721 INFO     [__main__] round 20 done: samples=10000 local_loss=0.701517 grad=(-0.002676, -1.072196) -> weights=1.996805 bias=1.967987
+2026-12-08 15:50:18,723 INFO     [src.server.trainer] round 21 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,730 INFO     [src.server.trainer] round 21 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=22)
+2026-12-08 15:50:18,730 INFO     [src.server.trainer] round 21 completed: workers=worker_1 total_samples=10000 grad=(-0.002408, -1.018588) global_loss=0.645474 weights 1.996805 -> 1.996925 bias 1.967987 -> 2.018917
+2026-12-08 15:50:18,731 INFO     [__main__] round 21 done: samples=10000 local_loss=0.645474 grad=(-0.002408, -1.018588) -> weights=1.996925 bias=2.018917
+2026-12-08 15:50:18,732 INFO     [src.server.trainer] round 22 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,738 INFO     [src.server.trainer] round 22 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=23)
+2026-12-08 15:50:18,738 INFO     [src.server.trainer] round 22 completed: workers=worker_1 total_samples=10000 grad=(-0.002209, -0.967661) global_loss=0.594894 weights 1.996925 -> 1.997036 bias 2.018917 -> 2.067300
+2026-12-08 15:50:18,740 INFO     [__main__] round 22 done: samples=10000 local_loss=0.594894 grad=(-0.002209, -0.967661) -> weights=1.997036 bias=2.067300
+2026-12-08 15:50:18,741 INFO     [src.server.trainer] round 23 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,747 INFO     [src.server.trainer] round 23 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=24)
+2026-12-08 15:50:18,747 INFO     [src.server.trainer] round 23 completed: workers=worker_1 total_samples=10000 grad=(-0.002052, -0.919279) global_loss=0.549246 weights 1.997036 -> 1.997138 bias 2.067300 -> 2.113264
+2026-12-08 15:50:18,748 INFO     [__main__] round 23 done: samples=10000 local_loss=0.549246 grad=(-0.002052, -0.919279) -> weights=1.997138 bias=2.113264
+2026-12-08 15:50:18,749 INFO     [src.server.trainer] round 24 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,755 INFO     [src.server.trainer] round 24 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=25)
+2026-12-08 15:50:18,755 INFO     [src.server.trainer] round 24 completed: workers=worker_1 total_samples=10000 grad=(-0.001923, -0.873317) global_loss=0.508048 weights 1.997138 -> 1.997235 bias 2.113264 -> 2.156929
+2026-12-08 15:50:18,756 INFO     [__main__] round 24 done: samples=10000 local_loss=0.508048 grad=(-0.001923, -0.873317) -> weights=1.997235 bias=2.156929
+2026-12-08 15:50:18,757 INFO     [src.server.trainer] round 25 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,763 INFO     [src.server.trainer] round 25 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=26)
+2026-12-08 15:50:18,763 INFO     [src.server.trainer] round 25 completed: workers=worker_1 total_samples=10000 grad=(-0.001811, -0.829653) global_loss=0.470867 weights 1.997235 -> 1.997325 bias 2.156929 -> 2.198412
+2026-12-08 15:50:18,764 INFO     [__main__] round 25 done: samples=10000 local_loss=0.470867 grad=(-0.001811, -0.829653) -> weights=1.997325 bias=2.198412
+2026-12-08 15:50:18,765 INFO     [src.server.trainer] round 26 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,771 INFO     [src.server.trainer] round 26 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=27)
+2026-12-08 15:50:18,772 INFO     [src.server.trainer] round 26 completed: workers=worker_1 total_samples=10000 grad=(-0.001711, -0.788171) global_loss=0.437311 weights 1.997325 -> 1.997411 bias 2.198412 -> 2.237821
+2026-12-08 15:50:18,772 INFO     [__main__] round 26 done: samples=10000 local_loss=0.437311 grad=(-0.001711, -0.788171) -> weights=1.997411 bias=2.237821
+2026-12-08 15:50:18,774 INFO     [src.server.trainer] round 27 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,779 INFO     [src.server.trainer] round 27 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=28)
+2026-12-08 15:50:18,779 INFO     [src.server.trainer] round 27 completed: workers=worker_1 total_samples=10000 grad=(-0.001620, -0.748764) global_loss=0.407027 weights 1.997411 -> 1.997492 bias 2.237821 -> 2.275259
+2026-12-08 15:50:18,780 INFO     [__main__] round 27 done: samples=10000 local_loss=0.407027 grad=(-0.001620, -0.748764) -> weights=1.997492 bias=2.275259
+2026-12-08 15:50:18,781 INFO     [src.server.trainer] round 28 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,787 INFO     [src.server.trainer] round 28 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=29)
+2026-12-08 15:50:18,787 INFO     [src.server.trainer] round 28 completed: workers=worker_1 total_samples=10000 grad=(-0.001536, -0.711327) global_loss=0.379695 weights 1.997492 -> 1.997568 bias 2.275259 -> 2.310825
+2026-12-08 15:50:18,788 INFO     [__main__] round 28 done: samples=10000 local_loss=0.379695 grad=(-0.001536, -0.711327) -> weights=1.997568 bias=2.310825
+2026-12-08 15:50:18,790 INFO     [src.server.trainer] round 29 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,796 INFO     [src.server.trainer] round 29 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=30)
+2026-12-08 15:50:18,796 INFO     [src.server.trainer] round 29 completed: workers=worker_1 total_samples=10000 grad=(-0.001457, -0.675762) global_loss=0.355028 weights 1.997568 -> 1.997641 bias 2.310825 -> 2.344613
+2026-12-08 15:50:18,797 INFO     [__main__] round 29 done: samples=10000 local_loss=0.355028 grad=(-0.001457, -0.675762) -> weights=1.997641 bias=2.344613
+2026-12-08 15:50:18,798 INFO     [src.server.trainer] round 30 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,805 INFO     [src.server.trainer] round 30 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=31)
+2026-12-08 15:50:18,805 INFO     [src.server.trainer] round 30 completed: workers=worker_1 total_samples=10000 grad=(-0.001383, -0.641975) global_loss=0.332766 weights 1.997641 -> 1.997710 bias 2.344613 -> 2.376712
+2026-12-08 15:50:18,806 INFO     [__main__] round 30 done: samples=10000 local_loss=0.332766 grad=(-0.001383, -0.641975) -> weights=1.997710 bias=2.376712
+2026-12-08 15:50:18,808 INFO     [src.server.trainer] round 31 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,813 INFO     [src.server.trainer] round 31 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=32)
+2026-12-08 15:50:18,813 INFO     [src.server.trainer] round 31 completed: workers=worker_1 total_samples=10000 grad=(-0.001313, -0.609878) global_loss=0.312675 weights 1.997710 -> 1.997776 bias 2.376712 -> 2.407206
+2026-12-08 15:50:18,814 INFO     [__main__] round 31 done: samples=10000 local_loss=0.312675 grad=(-0.001313, -0.609878) -> weights=1.997776 bias=2.407206
+2026-12-08 15:50:18,815 INFO     [src.server.trainer] round 32 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,821 INFO     [src.server.trainer] round 32 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=33)
+2026-12-08 15:50:18,822 INFO     [src.server.trainer] round 32 completed: workers=worker_1 total_samples=10000 grad=(-0.001247, -0.579385) global_loss=0.294542 weights 1.997776 -> 1.997838 bias 2.407206 -> 2.436175
+2026-12-08 15:50:18,823 INFO     [__main__] round 32 done: samples=10000 local_loss=0.294542 grad=(-0.001247, -0.579385) -> weights=1.997838 bias=2.436175
+2026-12-08 15:50:18,824 INFO     [src.server.trainer] round 33 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,829 INFO     [src.server.trainer] round 33 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=34)
+2026-12-08 15:50:18,829 INFO     [src.server.trainer] round 33 completed: workers=worker_1 total_samples=10000 grad=(-0.001185, -0.550416) global_loss=0.278177 weights 1.997838 -> 1.997898 bias 2.436175 -> 2.463696
+2026-12-08 15:50:18,830 INFO     [__main__] round 33 done: samples=10000 local_loss=0.278177 grad=(-0.001185, -0.550416) -> weights=1.997898 bias=2.463696
+2026-12-08 15:50:18,831 INFO     [src.server.trainer] round 34 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,838 INFO     [src.server.trainer] round 34 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=35)
+2026-12-08 15:50:18,838 INFO     [src.server.trainer] round 34 completed: workers=worker_1 total_samples=10000 grad=(-0.001125, -0.522897) global_loss=0.263408 weights 1.997898 -> 1.997954 bias 2.463696 -> 2.489841
+2026-12-08 15:50:18,839 INFO     [__main__] round 34 done: samples=10000 local_loss=0.263408 grad=(-0.001125, -0.522897) -> weights=1.997954 bias=2.489841
+2026-12-08 15:50:18,840 INFO     [src.server.trainer] round 35 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,845 INFO     [src.server.trainer] round 35 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=36)
+2026-12-08 15:50:18,845 INFO     [src.server.trainer] round 35 completed: workers=worker_1 total_samples=10000 grad=(-0.001069, -0.496753) global_loss=0.250078 weights 1.997954 -> 1.998007 bias 2.489841 -> 2.514679
+2026-12-08 15:50:18,846 INFO     [__main__] round 35 done: samples=10000 local_loss=0.250078 grad=(-0.001069, -0.496753) -> weights=1.998007 bias=2.514679
+2026-12-08 15:50:18,847 INFO     [src.server.trainer] round 36 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,853 INFO     [src.server.trainer] round 36 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=37)
+2026-12-08 15:50:18,853 INFO     [src.server.trainer] round 36 completed: workers=worker_1 total_samples=10000 grad=(-0.001016, -0.471916) global_loss=0.238049 weights 1.998007 -> 1.998058 bias 2.514679 -> 2.538274
+2026-12-08 15:50:18,854 INFO     [__main__] round 36 done: samples=10000 local_loss=0.238049 grad=(-0.001016, -0.471916) -> weights=1.998058 bias=2.538274
+2026-12-08 15:50:18,856 INFO     [src.server.trainer] round 37 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,862 INFO     [src.server.trainer] round 37 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=38)
+2026-12-08 15:50:18,862 INFO     [src.server.trainer] round 37 completed: workers=worker_1 total_samples=10000 grad=(-0.000965, -0.448321) global_loss=0.227192 weights 1.998058 -> 1.998106 bias 2.538274 -> 2.560690
+2026-12-08 15:50:18,863 INFO     [__main__] round 37 done: samples=10000 local_loss=0.227192 grad=(-0.000965, -0.448321) -> weights=1.998106 bias=2.560690
+2026-12-08 15:50:18,864 INFO     [src.server.trainer] round 38 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,870 INFO     [src.server.trainer] round 38 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=39)
+2026-12-08 15:50:18,870 INFO     [src.server.trainer] round 38 completed: workers=worker_1 total_samples=10000 grad=(-0.000917, -0.425906) global_loss=0.217393 weights 1.998106 -> 1.998152 bias 2.560690 -> 2.581986
+2026-12-08 15:50:18,871 INFO     [__main__] round 38 done: samples=10000 local_loss=0.217393 grad=(-0.000917, -0.425906) -> weights=1.998152 bias=2.581986
+2026-12-08 15:50:18,872 INFO     [src.server.trainer] round 39 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,877 INFO     [src.server.trainer] round 39 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=40)
+2026-12-08 15:50:18,877 INFO     [src.server.trainer] round 39 completed: workers=worker_1 total_samples=10000 grad=(-0.000871, -0.404611) global_loss=0.208550 weights 1.998152 -> 1.998196 bias 2.581986 -> 2.602216
+2026-12-08 15:50:18,878 INFO     [__main__] round 39 done: samples=10000 local_loss=0.208550 grad=(-0.000871, -0.404611) -> weights=1.998196 bias=2.602216
+2026-12-08 15:50:18,879 INFO     [src.server.trainer] round 40 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,885 INFO     [src.server.trainer] round 40 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=41)
+2026-12-08 15:50:18,885 INFO     [src.server.trainer] round 40 completed: workers=worker_1 total_samples=10000 grad=(-0.000827, -0.384381) global_loss=0.200569 weights 1.998196 -> 1.998237 bias 2.602216 -> 2.621435
+2026-12-08 15:50:18,886 INFO     [__main__] round 40 done: samples=10000 local_loss=0.200569 grad=(-0.000827, -0.384381) -> weights=1.998237 bias=2.621435
+2026-12-08 15:50:18,887 INFO     [src.server.trainer] round 41 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,894 INFO     [src.server.trainer] round 41 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=42)
+2026-12-08 15:50:18,894 INFO     [src.server.trainer] round 41 completed: workers=worker_1 total_samples=10000 grad=(-0.000786, -0.365163) global_loss=0.193367 weights 1.998237 -> 1.998276 bias 2.621435 -> 2.639693
+2026-12-08 15:50:18,895 INFO     [__main__] round 41 done: samples=10000 local_loss=0.193367 grad=(-0.000786, -0.365163) -> weights=1.998276 bias=2.639693
+2026-12-08 15:50:18,896 INFO     [src.server.trainer] round 42 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,902 INFO     [src.server.trainer] round 42 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=43)
+2026-12-08 15:50:18,903 INFO     [src.server.trainer] round 42 completed: workers=worker_1 total_samples=10000 grad=(-0.000746, -0.346905) global_loss=0.186866 weights 1.998276 -> 1.998314 bias 2.639693 -> 2.657039
+2026-12-08 15:50:18,904 INFO     [__main__] round 42 done: samples=10000 local_loss=0.186866 grad=(-0.000746, -0.346905) -> weights=1.998314 bias=2.657039
+2026-12-08 15:50:18,905 INFO     [src.server.trainer] round 43 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,911 INFO     [src.server.trainer] round 43 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=44)
+2026-12-08 15:50:18,912 INFO     [src.server.trainer] round 43 completed: workers=worker_1 total_samples=10000 grad=(-0.000709, -0.329560) global_loss=0.180999 weights 1.998314 -> 1.998349 bias 2.657039 -> 2.673517
+2026-12-08 15:50:18,912 INFO     [__main__] round 43 done: samples=10000 local_loss=0.180999 grad=(-0.000709, -0.329560) -> weights=1.998349 bias=2.673517
+2026-12-08 15:50:18,914 INFO     [src.server.trainer] round 44 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,921 INFO     [src.server.trainer] round 44 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=45)
+2026-12-08 15:50:18,922 INFO     [src.server.trainer] round 44 completed: workers=worker_1 total_samples=10000 grad=(-0.000674, -0.313083) global_loss=0.175704 weights 1.998349 -> 1.998383 bias 2.673517 -> 2.689171
+2026-12-08 15:50:18,923 INFO     [__main__] round 44 done: samples=10000 local_loss=0.175704 grad=(-0.000674, -0.313083) -> weights=1.998383 bias=2.689171
+2026-12-08 15:50:18,924 INFO     [src.server.trainer] round 45 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,930 INFO     [src.server.trainer] round 45 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=46)
+2026-12-08 15:50:18,931 INFO     [src.server.trainer] round 45 completed: workers=worker_1 total_samples=10000 grad=(-0.000640, -0.297429) global_loss=0.170926 weights 1.998383 -> 1.998415 bias 2.689171 -> 2.704042
+2026-12-08 15:50:18,932 INFO     [__main__] round 45 done: samples=10000 local_loss=0.170926 grad=(-0.000640, -0.297429) -> weights=1.998415 bias=2.704042
+2026-12-08 15:50:18,933 INFO     [src.server.trainer] round 46 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,939 INFO     [src.server.trainer] round 46 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=47)
+2026-12-08 15:50:18,940 INFO     [src.server.trainer] round 46 completed: workers=worker_1 total_samples=10000 grad=(-0.000608, -0.282558) global_loss=0.166613 weights 1.998415 -> 1.998445 bias 2.704042 -> 2.718170
+2026-12-08 15:50:18,941 INFO     [__main__] round 46 done: samples=10000 local_loss=0.166613 grad=(-0.000608, -0.282558) -> weights=1.998445 bias=2.718170
+2026-12-08 15:50:18,942 INFO     [src.server.trainer] round 47 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,947 INFO     [src.server.trainer] round 47 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=48)
+2026-12-08 15:50:18,948 INFO     [src.server.trainer] round 47 completed: workers=worker_1 total_samples=10000 grad=(-0.000578, -0.268431) global_loss=0.162721 weights 1.998445 -> 1.998474 bias 2.718170 -> 2.731592
+2026-12-08 15:50:18,949 INFO     [__main__] round 47 done: samples=10000 local_loss=0.162721 grad=(-0.000578, -0.268431) -> weights=1.998474 bias=2.731592
+2026-12-08 15:50:18,950 INFO     [src.server.trainer] round 48 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,957 INFO     [src.server.trainer] round 48 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=49)
+2026-12-08 15:50:18,957 INFO     [src.server.trainer] round 48 completed: workers=worker_1 total_samples=10000 grad=(-0.000549, -0.255010) global_loss=0.159208 weights 1.998474 -> 1.998502 bias 2.731592 -> 2.744342
+2026-12-08 15:50:18,958 INFO     [__main__] round 48 done: samples=10000 local_loss=0.159208 grad=(-0.000549, -0.255010) -> weights=1.998502 bias=2.744342
+2026-12-08 15:50:18,960 INFO     [src.server.trainer] round 49 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,965 INFO     [src.server.trainer] round 49 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=50)
+2026-12-08 15:50:18,966 INFO     [src.server.trainer] round 49 completed: workers=worker_1 total_samples=10000 grad=(-0.000521, -0.242260) global_loss=0.156038 weights 1.998502 -> 1.998528 bias 2.744342 -> 2.756455
+2026-12-08 15:50:18,966 INFO     [__main__] round 49 done: samples=10000 local_loss=0.156038 grad=(-0.000521, -0.242260) -> weights=1.998528 bias=2.756455
+2026-12-08 15:50:18,968 INFO     [src.server.trainer] round 50 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,974 INFO     [src.server.trainer] round 50 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=51)
+2026-12-08 15:50:18,974 INFO     [src.server.trainer] round 50 completed: workers=worker_1 total_samples=10000 grad=(-0.000495, -0.230147) global_loss=0.153177 weights 1.998528 -> 1.998552 bias 2.756455 -> 2.767963
+2026-12-08 15:50:18,976 INFO     [__main__] round 50 done: samples=10000 local_loss=0.153177 grad=(-0.000495, -0.230147) -> weights=1.998552 bias=2.767963
+2026-12-08 15:50:18,977 INFO     [src.server.trainer] round 51 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,983 INFO     [src.server.trainer] round 51 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=52)
+2026-12-08 15:50:18,983 INFO     [src.server.trainer] round 51 completed: workers=worker_1 total_samples=10000 grad=(-0.000470, -0.218640) global_loss=0.150595 weights 1.998552 -> 1.998576 bias 2.767963 -> 2.778895
+2026-12-08 15:50:18,984 INFO     [__main__] round 51 done: samples=10000 local_loss=0.150595 grad=(-0.000470, -0.218640) -> weights=1.998576 bias=2.778895
+2026-12-08 15:50:18,985 INFO     [src.server.trainer] round 52 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:18,992 INFO     [src.server.trainer] round 52 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=53)
+2026-12-08 15:50:18,992 INFO     [src.server.trainer] round 52 completed: workers=worker_1 total_samples=10000 grad=(-0.000447, -0.207709) global_loss=0.148264 weights 1.998576 -> 1.998598 bias 2.778895 -> 2.789280
+2026-12-08 15:50:18,993 INFO     [__main__] round 52 done: samples=10000 local_loss=0.148264 grad=(-0.000447, -0.207709) -> weights=1.998598 bias=2.789280
+2026-12-08 15:50:18,995 INFO     [src.server.trainer] round 53 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,000 INFO     [src.server.trainer] round 53 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=54)
+2026-12-08 15:50:19,001 INFO     [src.server.trainer] round 53 completed: workers=worker_1 total_samples=10000 grad=(-0.000425, -0.197324) global_loss=0.146161 weights 1.998598 -> 1.998620 bias 2.789280 -> 2.799146
+2026-12-08 15:50:19,002 INFO     [__main__] round 53 done: samples=10000 local_loss=0.146161 grad=(-0.000425, -0.197324) -> weights=1.998620 bias=2.799146
+2026-12-08 15:50:19,004 INFO     [src.server.trainer] round 54 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,011 INFO     [src.server.trainer] round 54 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=55)
+2026-12-08 15:50:19,011 INFO     [src.server.trainer] round 54 completed: workers=worker_1 total_samples=10000 grad=(-0.000403, -0.187458) global_loss=0.144263 weights 1.998620 -> 1.998640 bias 2.799146 -> 2.808519
+2026-12-08 15:50:19,012 INFO     [__main__] round 54 done: samples=10000 local_loss=0.144263 grad=(-0.000403, -0.187458) -> weights=1.998640 bias=2.808519
+2026-12-08 15:50:19,013 INFO     [src.server.trainer] round 55 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,019 INFO     [src.server.trainer] round 55 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=56)
+2026-12-08 15:50:19,019 INFO     [src.server.trainer] round 55 completed: workers=worker_1 total_samples=10000 grad=(-0.000383, -0.178085) global_loss=0.142550 weights 1.998640 -> 1.998659 bias 2.808519 -> 2.817423
+2026-12-08 15:50:19,020 INFO     [__main__] round 55 done: samples=10000 local_loss=0.142550 grad=(-0.000383, -0.178085) -> weights=1.998659 bias=2.817423
+2026-12-08 15:50:19,021 INFO     [src.server.trainer] round 56 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,027 INFO     [src.server.trainer] round 56 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=57)
+2026-12-08 15:50:19,027 INFO     [src.server.trainer] round 56 completed: workers=worker_1 total_samples=10000 grad=(-0.000364, -0.169181) global_loss=0.141004 weights 1.998659 -> 1.998677 bias 2.817423 -> 2.825882
+2026-12-08 15:50:19,028 INFO     [__main__] round 56 done: samples=10000 local_loss=0.141004 grad=(-0.000364, -0.169181) -> weights=1.998677 bias=2.825882
+2026-12-08 15:50:19,029 INFO     [src.server.trainer] round 57 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,034 INFO     [src.server.trainer] round 57 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=58)
+2026-12-08 15:50:19,034 INFO     [src.server.trainer] round 57 completed: workers=worker_1 total_samples=10000 grad=(-0.000346, -0.160722) global_loss=0.139608 weights 1.998677 -> 1.998694 bias 2.825882 -> 2.833919
+2026-12-08 15:50:19,035 INFO     [__main__] round 57 done: samples=10000 local_loss=0.139608 grad=(-0.000346, -0.160722) -> weights=1.998694 bias=2.833919
+2026-12-08 15:50:19,037 INFO     [src.server.trainer] round 58 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,043 INFO     [src.server.trainer] round 58 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=59)
+2026-12-08 15:50:19,043 INFO     [src.server.trainer] round 58 completed: workers=worker_1 total_samples=10000 grad=(-0.000329, -0.152687) global_loss=0.138349 weights 1.998694 -> 1.998711 bias 2.833919 -> 2.841553
+2026-12-08 15:50:19,044 INFO     [__main__] round 58 done: samples=10000 local_loss=0.138349 grad=(-0.000329, -0.152687) -> weights=1.998711 bias=2.841553
+2026-12-08 15:50:19,045 INFO     [src.server.trainer] round 59 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,050 INFO     [src.server.trainer] round 59 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=60)
+2026-12-08 15:50:19,050 INFO     [src.server.trainer] round 59 completed: workers=worker_1 total_samples=10000 grad=(-0.000312, -0.145052) global_loss=0.137213 weights 1.998711 -> 1.998726 bias 2.841553 -> 2.848805
+2026-12-08 15:50:19,051 INFO     [__main__] round 59 done: samples=10000 local_loss=0.137213 grad=(-0.000312, -0.145052) -> weights=1.998726 bias=2.848805
+2026-12-08 15:50:19,053 INFO     [src.server.trainer] round 60 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,059 INFO     [src.server.trainer] round 60 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=61)
+2026-12-08 15:50:19,059 INFO     [src.server.trainer] round 60 completed: workers=worker_1 total_samples=10000 grad=(-0.000297, -0.137800) global_loss=0.136187 weights 1.998726 -> 1.998741 bias 2.848805 -> 2.855695
+2026-12-08 15:50:19,060 INFO     [__main__] round 60 done: samples=10000 local_loss=0.136187 grad=(-0.000297, -0.137800) -> weights=1.998741 bias=2.855695
+2026-12-08 15:50:19,061 INFO     [src.server.trainer] round 61 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,066 INFO     [src.server.trainer] round 61 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=62)
+2026-12-08 15:50:19,066 INFO     [src.server.trainer] round 61 completed: workers=worker_1 total_samples=10000 grad=(-0.000282, -0.130910) global_loss=0.135261 weights 1.998741 -> 1.998755 bias 2.855695 -> 2.862241
+2026-12-08 15:50:19,067 INFO     [__main__] round 61 done: samples=10000 local_loss=0.135261 grad=(-0.000282, -0.130910) -> weights=1.998755 bias=2.862241
+2026-12-08 15:50:19,068 INFO     [src.server.trainer] round 62 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,074 INFO     [src.server.trainer] round 62 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=63)
+2026-12-08 15:50:19,075 INFO     [src.server.trainer] round 62 completed: workers=worker_1 total_samples=10000 grad=(-0.000268, -0.124365) global_loss=0.134426 weights 1.998755 -> 1.998769 bias 2.862241 -> 2.868459
+2026-12-08 15:50:19,075 INFO     [__main__] round 62 done: samples=10000 local_loss=0.134426 grad=(-0.000268, -0.124365) -> weights=1.998769 bias=2.868459
+2026-12-08 15:50:19,077 INFO     [src.server.trainer] round 63 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,082 INFO     [src.server.trainer] round 63 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=64)
+2026-12-08 15:50:19,082 INFO     [src.server.trainer] round 63 completed: workers=worker_1 total_samples=10000 grad=(-0.000254, -0.118147) global_loss=0.133672 weights 1.998769 -> 1.998781 bias 2.868459 -> 2.874367
+2026-12-08 15:50:19,083 INFO     [__main__] round 63 done: samples=10000 local_loss=0.133672 grad=(-0.000254, -0.118147) -> weights=1.998781 bias=2.874367
+2026-12-08 15:50:19,084 INFO     [src.server.trainer] round 64 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,090 INFO     [src.server.trainer] round 64 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=65)
+2026-12-08 15:50:19,091 INFO     [src.server.trainer] round 64 completed: workers=worker_1 total_samples=10000 grad=(-0.000242, -0.112240) global_loss=0.132991 weights 1.998781 -> 1.998794 bias 2.874367 -> 2.879979
+2026-12-08 15:50:19,092 INFO     [__main__] round 64 done: samples=10000 local_loss=0.132991 grad=(-0.000242, -0.112240) -> weights=1.998794 bias=2.879979
+2026-12-08 15:50:19,093 INFO     [src.server.trainer] round 65 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,098 INFO     [src.server.trainer] round 65 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=66)
+2026-12-08 15:50:19,098 INFO     [src.server.trainer] round 65 completed: workers=worker_1 total_samples=10000 grad=(-0.000229, -0.106628) global_loss=0.132377 weights 1.998794 -> 1.998805 bias 2.879979 -> 2.885310
+2026-12-08 15:50:19,099 INFO     [__main__] round 65 done: samples=10000 local_loss=0.132377 grad=(-0.000229, -0.106628) -> weights=1.998805 bias=2.885310
+2026-12-08 15:50:19,100 INFO     [src.server.trainer] round 66 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,106 INFO     [src.server.trainer] round 66 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=67)
+2026-12-08 15:50:19,106 INFO     [src.server.trainer] round 66 completed: workers=worker_1 total_samples=10000 grad=(-0.000218, -0.101297) global_loss=0.131823 weights 1.998805 -> 1.998816 bias 2.885310 -> 2.890375
+2026-12-08 15:50:19,107 INFO     [__main__] round 66 done: samples=10000 local_loss=0.131823 grad=(-0.000218, -0.101297) -> weights=1.998816 bias=2.890375
+2026-12-08 15:50:19,108 INFO     [src.server.trainer] round 67 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,114 INFO     [src.server.trainer] round 67 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=68)
+2026-12-08 15:50:19,114 INFO     [src.server.trainer] round 67 completed: workers=worker_1 total_samples=10000 grad=(-0.000207, -0.096232) global_loss=0.131323 weights 1.998816 -> 1.998826 bias 2.890375 -> 2.895186
+2026-12-08 15:50:19,115 INFO     [__main__] round 67 done: samples=10000 local_loss=0.131323 grad=(-0.000207, -0.096232) -> weights=1.998826 bias=2.895186
+2026-12-08 15:50:19,117 INFO     [src.server.trainer] round 68 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,123 INFO     [src.server.trainer] round 68 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=69)
+2026-12-08 15:50:19,124 INFO     [src.server.trainer] round 68 completed: workers=worker_1 total_samples=10000 grad=(-0.000197, -0.091421) global_loss=0.130871 weights 1.998826 -> 1.998836 bias 2.895186 -> 2.899757
+2026-12-08 15:50:19,124 INFO     [__main__] round 68 done: samples=10000 local_loss=0.130871 grad=(-0.000197, -0.091421) -> weights=1.998836 bias=2.899757
+2026-12-08 15:50:19,125 INFO     [src.server.trainer] round 69 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,131 INFO     [src.server.trainer] round 69 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=70)
+2026-12-08 15:50:19,132 INFO     [src.server.trainer] round 69 completed: workers=worker_1 total_samples=10000 grad=(-0.000187, -0.086850) global_loss=0.130464 weights 1.998836 -> 1.998845 bias 2.899757 -> 2.904100
+2026-12-08 15:50:19,132 INFO     [__main__] round 69 done: samples=10000 local_loss=0.130464 grad=(-0.000187, -0.086850) -> weights=1.998845 bias=2.904100
+2026-12-08 15:50:19,133 INFO     [src.server.trainer] round 70 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,140 INFO     [src.server.trainer] round 70 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=71)
+2026-12-08 15:50:19,140 INFO     [src.server.trainer] round 70 completed: workers=worker_1 total_samples=10000 grad=(-0.000178, -0.082507) global_loss=0.130096 weights 1.998845 -> 1.998854 bias 2.904100 -> 2.908225
+2026-12-08 15:50:19,141 INFO     [__main__] round 70 done: samples=10000 local_loss=0.130096 grad=(-0.000178, -0.082507) -> weights=1.998854 bias=2.908225
+2026-12-08 15:50:19,142 INFO     [src.server.trainer] round 71 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,147 INFO     [src.server.trainer] round 71 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=72)
+2026-12-08 15:50:19,147 INFO     [src.server.trainer] round 71 completed: workers=worker_1 total_samples=10000 grad=(-0.000169, -0.078382) global_loss=0.129764 weights 1.998854 -> 1.998863 bias 2.908225 -> 2.912144
+2026-12-08 15:50:19,148 INFO     [__main__] round 71 done: samples=10000 local_loss=0.129764 grad=(-0.000169, -0.078382) -> weights=1.998863 bias=2.912144
+2026-12-08 15:50:19,150 INFO     [src.server.trainer] round 72 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,157 INFO     [src.server.trainer] round 72 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=73)
+2026-12-08 15:50:19,157 INFO     [src.server.trainer] round 72 completed: workers=worker_1 total_samples=10000 grad=(-0.000160, -0.074463) global_loss=0.129465 weights 1.998863 -> 1.998871 bias 2.912144 -> 2.915868
+2026-12-08 15:50:19,158 INFO     [__main__] round 72 done: samples=10000 local_loss=0.129465 grad=(-0.000160, -0.074463) -> weights=1.998871 bias=2.915868
+2026-12-08 15:50:19,159 INFO     [src.server.trainer] round 73 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,164 INFO     [src.server.trainer] round 73 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=74)
+2026-12-08 15:50:19,164 INFO     [src.server.trainer] round 73 completed: workers=worker_1 total_samples=10000 grad=(-0.000152, -0.070740) global_loss=0.129194 weights 1.998871 -> 1.998878 bias 2.915868 -> 2.919405
+2026-12-08 15:50:19,165 INFO     [__main__] round 73 done: samples=10000 local_loss=0.129194 grad=(-0.000152, -0.070740) -> weights=1.998878 bias=2.919405
+2026-12-08 15:50:19,166 INFO     [src.server.trainer] round 74 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,171 INFO     [src.server.trainer] round 74 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=75)
+2026-12-08 15:50:19,172 INFO     [src.server.trainer] round 74 completed: workers=worker_1 total_samples=10000 grad=(-0.000145, -0.067203) global_loss=0.128950 weights 1.998878 -> 1.998886 bias 2.919405 -> 2.922765
+2026-12-08 15:50:19,172 INFO     [__main__] round 74 done: samples=10000 local_loss=0.128950 grad=(-0.000145, -0.067203) -> weights=1.998886 bias=2.922765
+2026-12-08 15:50:19,173 INFO     [src.server.trainer] round 75 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,179 INFO     [src.server.trainer] round 75 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=76)
+2026-12-08 15:50:19,179 INFO     [src.server.trainer] round 75 completed: workers=worker_1 total_samples=10000 grad=(-0.000137, -0.063843) global_loss=0.128730 weights 1.998886 -> 1.998892 bias 2.922765 -> 2.925957
+2026-12-08 15:50:19,180 INFO     [__main__] round 75 done: samples=10000 local_loss=0.128730 grad=(-0.000137, -0.063843) -> weights=1.998892 bias=2.925957
+2026-12-08 15:50:19,181 INFO     [src.server.trainer] round 76 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,186 INFO     [src.server.trainer] round 76 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=77)
+2026-12-08 15:50:19,187 INFO     [src.server.trainer] round 76 completed: workers=worker_1 total_samples=10000 grad=(-0.000131, -0.060651) global_loss=0.128531 weights 1.998892 -> 1.998899 bias 2.925957 -> 2.928990
+2026-12-08 15:50:19,187 INFO     [__main__] round 76 done: samples=10000 local_loss=0.128531 grad=(-0.000131, -0.060651) -> weights=1.998899 bias=2.928990
+2026-12-08 15:50:19,188 INFO     [src.server.trainer] round 77 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,193 INFO     [src.server.trainer] round 77 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=78)
+2026-12-08 15:50:19,193 INFO     [src.server.trainer] round 77 completed: workers=worker_1 total_samples=10000 grad=(-0.000124, -0.057619) global_loss=0.128352 weights 1.998899 -> 1.998905 bias 2.928990 -> 2.931870
+2026-12-08 15:50:19,195 INFO     [__main__] round 77 done: samples=10000 local_loss=0.128352 grad=(-0.000124, -0.057619) -> weights=1.998905 bias=2.931870
+2026-12-08 15:50:19,196 INFO     [src.server.trainer] round 78 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,200 INFO     [src.server.trainer] round 78 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=79)
+2026-12-08 15:50:19,201 INFO     [src.server.trainer] round 78 completed: workers=worker_1 total_samples=10000 grad=(-0.000118, -0.054738) global_loss=0.128190 weights 1.998905 -> 1.998911 bias 2.931870 -> 2.934607
+2026-12-08 15:50:19,202 INFO     [__main__] round 78 done: samples=10000 local_loss=0.128190 grad=(-0.000118, -0.054738) -> weights=1.998911 bias=2.934607
+2026-12-08 15:50:19,203 INFO     [src.server.trainer] round 79 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,209 INFO     [src.server.trainer] round 79 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=80)
+2026-12-08 15:50:19,209 INFO     [src.server.trainer] round 79 completed: workers=worker_1 total_samples=10000 grad=(-0.000112, -0.052001) global_loss=0.128044 weights 1.998911 -> 1.998917 bias 2.934607 -> 2.937207
+2026-12-08 15:50:19,210 INFO     [__main__] round 79 done: samples=10000 local_loss=0.128044 grad=(-0.000112, -0.052001) -> weights=1.998917 bias=2.937207
+2026-12-08 15:50:19,211 INFO     [src.server.trainer] round 80 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,216 INFO     [src.server.trainer] round 80 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=81)
+2026-12-08 15:50:19,216 INFO     [src.server.trainer] round 80 completed: workers=worker_1 total_samples=10000 grad=(-0.000106, -0.049401) global_loss=0.127912 weights 1.998917 -> 1.998922 bias 2.937207 -> 2.939677
+2026-12-08 15:50:19,217 INFO     [__main__] round 80 done: samples=10000 local_loss=0.127912 grad=(-0.000106, -0.049401) -> weights=1.998922 bias=2.939677
+2026-12-08 15:50:19,218 INFO     [src.server.trainer] round 81 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,227 INFO     [src.server.trainer] round 81 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=82)
+2026-12-08 15:50:19,227 INFO     [src.server.trainer] round 81 completed: workers=worker_1 total_samples=10000 grad=(-0.000101, -0.046931) global_loss=0.127793 weights 1.998922 -> 1.998927 bias 2.939677 -> 2.942024
+2026-12-08 15:50:19,228 INFO     [__main__] round 81 done: samples=10000 local_loss=0.127793 grad=(-0.000101, -0.046931) -> weights=1.998927 bias=2.942024
+2026-12-08 15:50:19,229 INFO     [src.server.trainer] round 82 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,234 INFO     [src.server.trainer] round 82 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=83)
+2026-12-08 15:50:19,235 INFO     [src.server.trainer] round 82 completed: workers=worker_1 total_samples=10000 grad=(-0.000096, -0.044585) global_loss=0.127686 weights 1.998927 -> 1.998932 bias 2.942024 -> 2.944253
+2026-12-08 15:50:19,236 INFO     [__main__] round 82 done: samples=10000 local_loss=0.127686 grad=(-0.000096, -0.044585) -> weights=1.998932 bias=2.944253
+2026-12-08 15:50:19,237 INFO     [src.server.trainer] round 83 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,243 INFO     [src.server.trainer] round 83 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=84)
+2026-12-08 15:50:19,243 INFO     [src.server.trainer] round 83 completed: workers=worker_1 total_samples=10000 grad=(-0.000091, -0.042356) global_loss=0.127589 weights 1.998932 -> 1.998936 bias 2.944253 -> 2.946371
+2026-12-08 15:50:19,244 INFO     [__main__] round 83 done: samples=10000 local_loss=0.127589 grad=(-0.000091, -0.042356) -> weights=1.998936 bias=2.946371
+2026-12-08 15:50:19,246 INFO     [src.server.trainer] round 84 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,251 INFO     [src.server.trainer] round 84 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=85)
+2026-12-08 15:50:19,252 INFO     [src.server.trainer] round 84 completed: workers=worker_1 total_samples=10000 grad=(-0.000087, -0.040238) global_loss=0.127502 weights 1.998936 -> 1.998941 bias 2.946371 -> 2.948383
+2026-12-08 15:50:19,253 INFO     [__main__] round 84 done: samples=10000 local_loss=0.127502 grad=(-0.000087, -0.040238) -> weights=1.998941 bias=2.948383
+2026-12-08 15:50:19,254 INFO     [src.server.trainer] round 85 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,261 INFO     [src.server.trainer] round 85 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=86)
+2026-12-08 15:50:19,262 INFO     [src.server.trainer] round 85 completed: workers=worker_1 total_samples=10000 grad=(-0.000082, -0.038226) global_loss=0.127423 weights 1.998941 -> 1.998945 bias 2.948383 -> 2.950294
+2026-12-08 15:50:19,263 INFO     [__main__] round 85 done: samples=10000 local_loss=0.127423 grad=(-0.000082, -0.038226) -> weights=1.998945 bias=2.950294
+2026-12-08 15:50:19,264 INFO     [src.server.trainer] round 86 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,269 INFO     [src.server.trainer] round 86 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=87)
+2026-12-08 15:50:19,269 INFO     [src.server.trainer] round 86 completed: workers=worker_1 total_samples=10000 grad=(-0.000078, -0.036315) global_loss=0.127352 weights 1.998945 -> 1.998949 bias 2.950294 -> 2.952110
+2026-12-08 15:50:19,270 INFO     [__main__] round 86 done: samples=10000 local_loss=0.127352 grad=(-0.000078, -0.036315) -> weights=1.998949 bias=2.952110
+2026-12-08 15:50:19,272 INFO     [src.server.trainer] round 87 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,277 INFO     [src.server.trainer] round 87 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=88)
+2026-12-08 15:50:19,278 INFO     [src.server.trainer] round 87 completed: workers=worker_1 total_samples=10000 grad=(-0.000074, -0.034499) global_loss=0.127287 weights 1.998949 -> 1.998952 bias 2.952110 -> 2.953835
+2026-12-08 15:50:19,278 INFO     [__main__] round 87 done: samples=10000 local_loss=0.127287 grad=(-0.000074, -0.034499) -> weights=1.998952 bias=2.953835
+2026-12-08 15:50:19,280 INFO     [src.server.trainer] round 88 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,287 INFO     [src.server.trainer] round 88 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=89)
+2026-12-08 15:50:19,287 INFO     [src.server.trainer] round 88 completed: workers=worker_1 total_samples=10000 grad=(-0.000071, -0.032774) global_loss=0.127229 weights 1.998952 -> 1.998956 bias 2.953835 -> 2.955474
+2026-12-08 15:50:19,288 INFO     [__main__] round 88 done: samples=10000 local_loss=0.127229 grad=(-0.000071, -0.032774) -> weights=1.998956 bias=2.955474
+2026-12-08 15:50:19,289 INFO     [src.server.trainer] round 89 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,295 INFO     [src.server.trainer] round 89 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=90)
+2026-12-08 15:50:19,295 INFO     [src.server.trainer] round 89 completed: workers=worker_1 total_samples=10000 grad=(-0.000067, -0.031136) global_loss=0.127177 weights 1.998956 -> 1.998959 bias 2.955474 -> 2.957030
+2026-12-08 15:50:19,296 INFO     [__main__] round 89 done: samples=10000 local_loss=0.127177 grad=(-0.000067, -0.031136) -> weights=1.998959 bias=2.957030
+2026-12-08 15:50:19,297 INFO     [src.server.trainer] round 90 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,304 INFO     [src.server.trainer] round 90 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=91)
+2026-12-08 15:50:19,304 INFO     [src.server.trainer] round 90 completed: workers=worker_1 total_samples=10000 grad=(-0.000064, -0.029579) global_loss=0.127130 weights 1.998959 -> 1.998963 bias 2.957030 -> 2.958509
+2026-12-08 15:50:19,306 INFO     [__main__] round 90 done: samples=10000 local_loss=0.127130 grad=(-0.000064, -0.029579) -> weights=1.998963 bias=2.958509
+2026-12-08 15:50:19,307 INFO     [src.server.trainer] round 91 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,312 INFO     [src.server.trainer] round 91 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=92)
+2026-12-08 15:50:19,313 INFO     [src.server.trainer] round 91 completed: workers=worker_1 total_samples=10000 grad=(-0.000060, -0.028100) global_loss=0.127087 weights 1.998963 -> 1.998966 bias 2.958509 -> 2.959914
+2026-12-08 15:50:19,313 INFO     [__main__] round 91 done: samples=10000 local_loss=0.127087 grad=(-0.000060, -0.028100) -> weights=1.998966 bias=2.959914
+2026-12-08 15:50:19,314 INFO     [src.server.trainer] round 92 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,320 INFO     [src.server.trainer] round 92 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=93)
+2026-12-08 15:50:19,320 INFO     [src.server.trainer] round 92 completed: workers=worker_1 total_samples=10000 grad=(-0.000057, -0.026695) global_loss=0.127048 weights 1.998966 -> 1.998968 bias 2.959914 -> 2.961249
+2026-12-08 15:50:19,321 INFO     [__main__] round 92 done: samples=10000 local_loss=0.127048 grad=(-0.000057, -0.026695) -> weights=1.998968 bias=2.961249
+2026-12-08 15:50:19,323 INFO     [src.server.trainer] round 93 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,328 INFO     [src.server.trainer] round 93 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=94)
+2026-12-08 15:50:19,328 INFO     [src.server.trainer] round 93 completed: workers=worker_1 total_samples=10000 grad=(-0.000055, -0.025360) global_loss=0.127014 weights 1.998968 -> 1.998971 bias 2.961249 -> 2.962517
+2026-12-08 15:50:19,329 INFO     [__main__] round 93 done: samples=10000 local_loss=0.127014 grad=(-0.000055, -0.025360) -> weights=1.998971 bias=2.962517
+2026-12-08 15:50:19,330 INFO     [src.server.trainer] round 94 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,336 INFO     [src.server.trainer] round 94 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=95)
+2026-12-08 15:50:19,336 INFO     [src.server.trainer] round 94 completed: workers=worker_1 total_samples=10000 grad=(-0.000052, -0.024092) global_loss=0.126982 weights 1.998971 -> 1.998974 bias 2.962517 -> 2.963722
+2026-12-08 15:50:19,337 INFO     [__main__] round 94 done: samples=10000 local_loss=0.126982 grad=(-0.000052, -0.024092) -> weights=1.998974 bias=2.963722
+2026-12-08 15:50:19,338 INFO     [src.server.trainer] round 95 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,346 INFO     [src.server.trainer] round 95 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=96)
+2026-12-08 15:50:19,346 INFO     [src.server.trainer] round 95 completed: workers=worker_1 total_samples=10000 grad=(-0.000049, -0.022888) global_loss=0.126954 weights 1.998974 -> 1.998976 bias 2.963722 -> 2.964866
+2026-12-08 15:50:19,347 INFO     [__main__] round 95 done: samples=10000 local_loss=0.126954 grad=(-0.000049, -0.022888) -> weights=1.998976 bias=2.964866
+2026-12-08 15:50:19,348 INFO     [src.server.trainer] round 96 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,353 INFO     [src.server.trainer] round 96 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=97)
+2026-12-08 15:50:19,353 INFO     [src.server.trainer] round 96 completed: workers=worker_1 total_samples=10000 grad=(-0.000047, -0.021743) global_loss=0.126929 weights 1.998976 -> 1.998979 bias 2.964866 -> 2.965953
+2026-12-08 15:50:19,354 INFO     [__main__] round 96 done: samples=10000 local_loss=0.126929 grad=(-0.000047, -0.021743) -> weights=1.998979 bias=2.965953
+2026-12-08 15:50:19,355 INFO     [src.server.trainer] round 97 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,360 INFO     [src.server.trainer] round 97 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=98)
+2026-12-08 15:50:19,361 INFO     [src.server.trainer] round 97 completed: workers=worker_1 total_samples=10000 grad=(-0.000044, -0.020656) global_loss=0.126905 weights 1.998979 -> 1.998981 bias 2.965953 -> 2.966986
+2026-12-08 15:50:19,361 INFO     [__main__] round 97 done: samples=10000 local_loss=0.126905 grad=(-0.000044, -0.020656) -> weights=1.998981 bias=2.966986
+2026-12-08 15:50:19,363 INFO     [src.server.trainer] round 98 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,368 INFO     [src.server.trainer] round 98 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=99)
+2026-12-08 15:50:19,368 INFO     [src.server.trainer] round 98 completed: workers=worker_1 total_samples=10000 grad=(-0.000042, -0.019623) global_loss=0.126885 weights 1.998981 -> 1.998983 bias 2.966986 -> 2.967967
+2026-12-08 15:50:19,369 INFO     [__main__] round 98 done: samples=10000 local_loss=0.126885 grad=(-0.000042, -0.019623) -> weights=1.998983 bias=2.967967
+2026-12-08 15:50:19,371 INFO     [src.server.trainer] round 99 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:19,376 INFO     [src.server.trainer] round 99 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\warmup\single_worker\run_1\checkpoints\latest.json (round_id=100)
+2026-12-08 15:50:19,376 INFO     [src.server.trainer] round 99 completed: workers=worker_1 total_samples=10000 grad=(-0.000040, -0.018642) global_loss=0.126866 weights 1.998983 -> 1.998985 bias 2.967967 -> 2.968899
+2026-12-08 15:50:19,377 INFO     [__main__] round 99 done: samples=10000 local_loss=0.126866 grad=(-0.000040, -0.018642) -> weights=1.998985 bias=2.968899
+2026-12-08 15:50:19,377 INFO     [__main__] training complete: rounds 0..99, final local_loss=0.126849, weights=1.998985 bias=2.968899, elapsed=0.848s
+[start_workers] launching worker_1
+[start_workers] all 1 workers finished training successfully
+TRAINING_SUMMARY {"round_id": 100, "expected_rounds": 100, "worker_count": 1, "weights": 1.9989848595215303, "bias": 2.9688993939937878, "training_complete": true, "training_failed": false, "training_seconds": 1.8703128000015568, "error": ""}

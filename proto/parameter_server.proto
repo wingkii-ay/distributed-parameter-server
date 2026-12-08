@@ -1,0 +1,67 @@
+syntax = "proto3";
+
+package parameterserver;
+
+// Parameter Server RPC interface.
+//
+// Round semantics (see PROJECT_SPEC.md section 16.2):
+//   round_id is the number of completed parameter updates, starting at 0.
+//   A worker fetches parameters for round r, computes gradients/loss on them,
+//   submits with round_id = r, and receives the parameters of round r + 1.
+service ParameterServer {
+  // Returns the current global parameters. Used once at training start and
+  // available for tests/monitoring afterwards.
+  rpc GetParameters(GetParametersRequest) returns (GetParametersResponse);
+
+  // Submits one worker's gradient for the current round. The call blocks until
+  // every expected worker has submitted or the barrier timeout expires.
+  rpc SubmitGradient(SubmitGradientRequest) returns (SubmitGradientResponse);
+
+  // Read-only training status for tests and monitoring.
+  rpc GetTrainingStatus(GetTrainingStatusRequest) returns (GetTrainingStatusResponse);
+}
+
+message GetParametersRequest {
+  string worker_id = 1;
+}
+
+message GetParametersResponse {
+  double weights = 1;
+  double bias = 2;
+  int64 round_id = 3;
+  double learning_rate = 4;
+}
+
+message SubmitGradientRequest {
+  string worker_id = 1;
+  int64 round_id = 2;
+  double grad_w = 3;
+  double grad_b = 4;
+  int64 sample_count = 5;
+  // Local loss computed with the same (pre-update) parameters as the gradient.
+  double local_loss = 6;
+}
+
+message SubmitGradientResponse {
+  bool success = 1;
+  int64 completed_round = 2;
+  double updated_weights = 3;
+  double updated_bias = 4;
+  // Human-readable failure reason; empty on success.
+  string error = 5;
+}
+
+message GetTrainingStatusRequest {}
+
+message GetTrainingStatusResponse {
+  int64 round_id = 1;
+  int64 submitted_worker_count = 2;
+  int64 expected_worker_count = 3;
+  double weights = 4;
+  double bias = 5;
+  bool training_complete = 6;
+  // Terminal failure state: barrier timeout or another fatal training error.
+  bool training_failed = 7;
+  // Human-readable failure reason; empty while training is healthy.
+  string error = 8;
+}

@@ -1,0 +1,43 @@
+2026-12-08 15:50:24,058 INFO     [__main__] worker worker_1 connecting to 127.0.0.1:52216 (rpc timeout 10.0s, submit deadline 75.0s)
+2026-12-08 15:50:24,070 INFO     [__main__] connected; GetParameters -> {"weights": 0.0, "bias": 0.0, "round_id": 0, "learning_rate": 0.05}
+2026-12-08 15:50:24,072 INFO     [__main__] initial GetTrainingStatus -> {"round_id": 0, "submitted_worker_count": 0, "expected_worker_count": 1, "weights": 0.0, "bias": 0.0, "training_complete": false, "training_failed": false, "error": ""}
+2026-12-08 15:50:24,096 INFO     [__main__] local dataset: 10000 samples; starting at round 0 with weights=0.000000 bias=0.000000
+2026-12-08 15:50:24,125 INFO     [__main__] round 0 done: samples=10000 local_loss=21.062286 grad=(-16.530595, -2.955240) -> weights=0.826530 bias=0.147762
+2026-12-08 15:50:24,135 INFO     [__main__] round 1 done: samples=10000 local_loss=9.804199 grad=(-9.678682, -2.820448) -> weights=1.310464 bias=0.288784
+2026-12-08 15:50:24,146 INFO     [__main__] round 2 done: samples=10000 local_loss=5.702534 grad=(-5.667734, -2.687020) -> weights=1.593851 bias=0.423135
+2026-12-08 15:50:24,156 INFO     [__main__] round 3 done: samples=10000 local_loss=4.076785 grad=(-3.319778, -2.557116) -> weights=1.759839 bias=0.550991
+2026-12-08 15:50:24,166 INFO     [__main__] round 4 done: samples=10000 local_loss=3.320880 grad=(-1.945275, -2.431866) -> weights=1.857103 bias=0.672585
+2026-12-08 15:50:24,176 INFO     [__main__] round 5 done: samples=10000 local_loss=2.882409 grad=(-1.140596, -2.311799) -> weights=1.914133 bias=0.788174
+2026-12-08 15:50:24,186 INFO     [__main__] round 6 done: samples=10000 local_loss=2.570204 grad=(-0.669474, -2.197104) -> weights=1.947607 bias=0.898030
+2026-12-08 15:50:24,197 INFO     [__main__] round 7 done: samples=10000 local_loss=2.317053 grad=(-0.393608, -2.087774) -> weights=1.967287 bias=1.002418
+2026-12-08 15:50:24,208 INFO     [__main__] round 8 done: samples=10000 local_loss=2.098389 grad=(-0.232041, -1.983694) -> weights=1.978889 bias=1.101603
+2026-12-08 15:50:24,217 INFO     [__main__] round 9 done: samples=10000 local_loss=1.904404 grad=(-0.137384, -1.884691) -> weights=1.985758 bias=1.195838
+2026-12-08 15:50:24,228 INFO     [__main__] round 10 done: samples=10000 local_loss=1.730482 grad=(-0.081898, -1.790565) -> weights=1.989853 bias=1.285366
+2026-12-08 15:50:24,238 INFO     [__main__] round 11 done: samples=10000 local_loss=1.573912 grad=(-0.049345, -1.701101) -> weights=1.992320 bias=1.370421
+2026-12-08 15:50:24,247 INFO     [__main__] round 12 done: samples=10000 local_loss=1.432743 grad=(-0.030219, -1.616084) -> weights=1.993831 bias=1.451225
+2026-12-08 15:50:24,256 INFO     [__main__] round 13 done: samples=10000 local_loss=1.305383 grad=(-0.018957, -1.535304) -> weights=1.994779 bias=1.527990
+2026-12-08 15:50:24,265 INFO     [__main__] round 14 done: samples=10000 local_loss=1.190456 grad=(-0.012302, -1.458553) -> weights=1.995394 bias=1.600918
+2026-12-08 15:50:24,273 INFO     [__main__] round 15 done: samples=10000 local_loss=1.086739 grad=(-0.008345, -1.385635) -> weights=1.995812 bias=1.670200
+2026-12-08 15:50:24,281 INFO     [__main__] round 16 done: samples=10000 local_loss=0.993137 grad=(-0.005972, -1.316360) -> weights=1.996110 bias=1.736018
+2026-12-08 15:50:24,291 INFO     [__main__] round 17 done: samples=10000 local_loss=0.908661 grad=(-0.004529, -1.250547) -> weights=1.996337 bias=1.798545
+2026-12-08 15:50:24,299 INFO     [__main__] round 18 done: samples=10000 local_loss=0.832421 grad=(-0.003632, -1.188023) -> weights=1.996518 bias=1.857946
+2026-12-08 15:50:24,309 INFO     [__main__] round 19 done: samples=10000 local_loss=0.763615 grad=(-0.003058, -1.128625) -> weights=1.996671 bias=1.914377
+2026-12-08 15:50:24,317 INFO     [__main__] round 20 done: samples=10000 local_loss=0.701517 grad=(-0.002676, -1.072196) -> weights=1.996805 bias=1.967987
+2026-12-08 15:50:24,328 INFO     [__main__] round 21 done: samples=10000 local_loss=0.645474 grad=(-0.002408, -1.018588) -> weights=1.996925 bias=2.018917
+2026-12-08 15:50:24,337 INFO     [__main__] round 22 done: samples=10000 local_loss=0.594894 grad=(-0.002209, -0.967661) -> weights=1.997036 bias=2.067300
+2026-12-08 15:50:24,348 INFO     [__main__] round 23 done: samples=10000 local_loss=0.549246 grad=(-0.002052, -0.919279) -> weights=1.997138 bias=2.113264
+2026-12-08 15:50:24,358 INFO     [__main__] round 24 done: samples=10000 local_loss=0.508048 grad=(-0.001923, -0.873317) -> weights=1.997235 bias=2.156929
+2026-12-08 15:50:24,367 INFO     [__main__] round 25 done: samples=10000 local_loss=0.470867 grad=(-0.001811, -0.829653) -> weights=1.997325 bias=2.198412
+2026-12-08 15:50:24,376 INFO     [__main__] round 26 done: samples=10000 local_loss=0.437311 grad=(-0.001711, -0.788171) -> weights=1.997411 bias=2.237821
+2026-12-08 15:50:24,386 INFO     [__main__] round 27 done: samples=10000 local_loss=0.407027 grad=(-0.001620, -0.748764) -> weights=1.997492 bias=2.275259
+2026-12-08 15:50:24,396 INFO     [__main__] round 28 done: samples=10000 local_loss=0.379695 grad=(-0.001536, -0.711327) -> weights=1.997568 bias=2.310825
+2026-12-08 15:50:24,406 INFO     [__main__] round 29 done: samples=10000 local_loss=0.355028 grad=(-0.001457, -0.675762) -> weights=1.997641 bias=2.344613
+2026-12-08 15:50:24,414 INFO     [__main__] round 30 done: samples=10000 local_loss=0.332766 grad=(-0.001383, -0.641975) -> weights=1.997710 bias=2.376712
+2026-12-08 15:50:24,423 INFO     [__main__] round 31 done: samples=10000 local_loss=0.312675 grad=(-0.001313, -0.609878) -> weights=1.997776 bias=2.407206
+2026-12-08 15:50:24,431 INFO     [__main__] round 32 done: samples=10000 local_loss=0.294542 grad=(-0.001247, -0.579385) -> weights=1.997838 bias=2.436175
+2026-12-08 15:50:24,441 INFO     [__main__] round 33 done: samples=10000 local_loss=0.278177 grad=(-0.001185, -0.550416) -> weights=1.997898 bias=2.463696
+2026-12-08 15:50:24,450 INFO     [__main__] round 34 done: samples=10000 local_loss=0.263408 grad=(-0.001125, -0.522897) -> weights=1.997954 bias=2.489841
+2026-12-08 15:50:24,459 INFO     [__main__] round 35 done: samples=10000 local_loss=0.250078 grad=(-0.001069, -0.496753) -> weights=1.998007 bias=2.514679
+2026-12-08 15:50:24,469 INFO     [__main__] round 36 done: samples=10000 local_loss=0.238049 grad=(-0.001016, -0.471916) -> weights=1.998058 bias=2.538274
+2026-12-08 15:50:24,481 INFO     [__main__] round 37 done: samples=10000 local_loss=0.227192 grad=(-0.000965, -0.448321) -> weights=1.998106 bias=2.560690
+2026-12-08 15:50:24,493 ERROR    [__main__] round 38 rejected by Parameter Server: training failed: checkpoint save failed after round 38: failed to write checkpoint D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\runs\single_worker\run_1\checkpoints\latest.json: [WinError 5] 拒绝访问。: 'D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\.latest.json.zh4e8_xp.tmp' -> 'D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\latest.json'

@@ -1,0 +1,2 @@
+2026-12-08 15:48:04,857 INFO     [__main__] starting Parameter Server process
+2026-12-08 15:48:05,405 INFO     [__main__] Parameter Server ready at 127.0.0.1:64707; starting 1 worker processes

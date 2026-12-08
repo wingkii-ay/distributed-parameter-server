@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Crash leftovers / generic temporary files
+*.tmp
+
+# Runtime artifacts (directory markers are kept)
+logs/*.log
+checkpoints/*
+!checkpoints/.gitkeep
+data/generated/*
+!data/generated/.gitkeep
+results/metrics/*.jsonl
+!results/metrics/.gitkeep
+
+# Formal experiment artifacts under results/benchmark_* and results/figures
+# (JSONL, CSV, JSON, PNG and the per-run configs/logs/checkpoints) are
+# intentionally NOT ignored so they can be delivered with the project.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,20 @@
+2026-12-08 15:50:16,415 INFO     [__main__] output directory: D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z
+2026-12-08 15:50:16,416 INFO     [__main__] experiment: 5 formal runs per config, 1 warm-up runs, workers=['worker_1', 'worker_2']
+2026-12-08 15:50:19,525 INFO     [__main__] warm-up 1/1 single_worker complete
+2026-12-08 15:50:22,332 INFO     [__main__] warm-up 1/1 two_workers complete
+2026-12-08 15:50:22,339 INFO     [__main__] formal run 1/5: single_worker
+2026-12-08 15:50:24,639 ERROR    [__main__] benchmark failed: training failed for D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\runs\single_worker\run_1\config.json (exit 1)
+--- log tail ---
+8274
+2026-12-08 15:50:24,470 INFO     [src.server.trainer] round 37 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:24,477 INFO     [src.server.trainer] round 37 checkpoint saved to D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\runs\single_worker\run_1\checkpoints\latest.json (round_id=38)
+2026-12-08 15:50:24,478 INFO     [src.server.trainer] round 37 completed: workers=worker_1 total_samples=10000 grad=(-0.000965, -0.448321) global_loss=0.227192 weights 1.998058 -> 1.998106 bias 2.538274 -> 2.560690
+2026-12-08 15:50:24,481 INFO     [__main__] round 37 done: samples=10000 local_loss=0.227192 grad=(-0.000965, -0.448321) -> weights=1.998106 bias=2.560690
+2026-12-08 15:50:24,483 INFO     [src.server.trainer] round 38 barrier started by worker_1 (timeout 60.0s, expected 1 workers)
+2026-12-08 15:50:24,490 ERROR    [src.server.trainer] training failed: checkpoint save failed after round 38: failed to write checkpoint D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\runs\single_worker\run_1\checkpoints\latest.json: [WinError 5] �ܾ����ʡ�: 'D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\.latest.json.zh4e8_xp.tmp' -> 'D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\latest.json'
+2026-12-08 15:50:24,493 ERROR    [__main__] round 38 rejected by Parameter Server: training failed: checkpoint save failed after round 38: failed to write checkpoint D:\MyProjects\distributed-parameter-server\results\benchmark_20261208T075016Z\runs\single_worker\run_1\checkpoints\latest.json: [WinError 5] �ܾ����ʡ�: 'D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\.latest.json.zh4e8_xp.tmp' -> 'D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\latest.json'
+[start_workers] launching worker_1
+[start_workers] worker_1 failed with exit code 1
+2026-12-08 15:50:24,568 ERROR    [__main__] worker driver exited with code 1
+TRAINING_SUMMARY {"round_id": 38, "expected_rounds": 100, "worker_count": 1, "weights": 1.9981064538939501, "bias": 2.560690340575689, "training_complete": false, "training_failed": true, "training_seconds": 1.2534503000024415, "error": "checkpoint save failed after round 38: failed to write checkpoint D:\\MyProjects\\distributed-parameter-server\\results\\benchmark_20261208T075016Z\\runs\\single_worker\\run_1\\checkpoints\\latest.json: [WinError 5] �ܾ����ʡ�: 'D:\\\\MyProjects\\\\distributed-parameter-server\\\\results\\\\benchmark_20261208T075016Z\\\\runs\\\\single_worker\\\\run_1\\\\checkpoints\\\\.latest.json.zh4e8_xp.tmp' -> 'D:\\\\MyProjects\\\\distributed-parameter-server\\\\results\\\\benchmark_20261208T075016Z\\\\runs\\\\single_worker\\\\run_1\\\\checkpoints\\\\latest.json'"}
+

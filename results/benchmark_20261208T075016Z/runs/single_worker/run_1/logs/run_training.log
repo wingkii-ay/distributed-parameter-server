@@ -1,0 +1,3 @@
+2026-12-08 15:50:22,775 INFO     [__main__] starting Parameter Server process
+2026-12-08 15:50:23,314 INFO     [__main__] Parameter Server ready at 127.0.0.1:52216; starting 1 worker processes
+2026-12-08 15:50:24,568 ERROR    [__main__] worker driver exited with code 1
